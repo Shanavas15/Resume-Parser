@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Trained model & data
+resume_ner_model/
+data/
+*.spacy
+
+# Generated outputs
+parsed_resumes.json
+.env
